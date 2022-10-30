@@ -7,3 +7,5 @@
 
    * [Meeting 2 Agenda](https://github.com/2054901029/laboratory-inventory-management-system/wiki/Meeting-2-Agenda)
    * [Meeting 2 Minutes](https://github.com/2054901029/laboratory-inventory-management-system/wiki/Meeting-2-Minutes)
+
+   * [Sprint-2 Planning Agenda](https://github.com/2054901029/laboratory-inventory-management-system/wiki/Sprint-2-Planning-Agenda)
